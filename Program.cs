@@ -1,4 +1,6 @@
-﻿class Guesser{
+﻿using System.Reflection;
+
+class Guesser{
     static void Main()
     {
         Game();
@@ -19,15 +21,14 @@
 
         Console.WriteLine("Hello! I will generate a random number between 1- 50.");
         Console.WriteLine("Choose a difficulty level: Easy Medium Hard");
-        level = Console.ReadLine();
+        level = Console.ReadLine() ?? "Easy";
         maxAllowed = checkLevel(level);
         Console.WriteLine($"Guess the correct number within {maxAllowed} attempts given provided hints.");
 
         do 
         {
             Console.Write("\nEnter your guess: ");
-            string input = Console.ReadLine(); 
-            if(Int32.TryParse(input, out guess))  //check if input is an integer
+            if(Int32.TryParse(Console.ReadLine(), out guess))  //check if input is an integer
             {
                 userGuesses[numGuesses] = guess;
                 correct = checkGuess(guess);
@@ -60,20 +61,22 @@
     }
     static int checkLevel(string difficulty)
     {
-        difficulty.ToLower();
-        difficulty = char.ToUpper(difficulty[0]) + difficulty.Substring(1);
+        difficulty = difficulty.Trim().ToLower();
 
         try{
-            if(difficulty == "Hard")
+            if(difficulty == "hard")
             {
+                Console.WriteLine("Level: Hard");
                 return 5;
             }
-            else if (difficulty == "Medium")
+            else if (difficulty == "medium")
             {
+                Console.WriteLine("Level: Medium");
                 return 8;
             }
-            else if (difficulty == "Easy")
+            else if (difficulty == "easy" || difficulty == "")
             {
+                Console.WriteLine("Level: Easy");
                 return 10;
             }
             else
