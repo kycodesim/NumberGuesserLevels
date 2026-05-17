@@ -12,21 +12,32 @@
     {
         bool correct = false; //boolean that becomes true once the correct number is guessed
         int guess; //user input
-        int maxAllowed = 10; //becomes true when total guesses exceed allowed amount
-
-        Console.WriteLine("Hello! I will generate a random number between 1- 50.");
-        Console.WriteLine($"Guess the correct number within {maxAllowed} attempts given provided hints.");
-
+        int maxAllowed; //becomes true when total guesses exceed allowed amount
+        string level;
         Random genNum = new Random();
         correctNum = genNum.Next(1, 51);
+
+        Console.WriteLine("Hello! I will generate a random number between 1- 50.");
+        Console.WriteLine("Choose a difficulty level: Easy Medium Hard");
+        level = Console.ReadLine();
+        maxAllowed = checkLevel(level);
+        Console.WriteLine($"Guess the correct number within {maxAllowed} attempts given provided hints.");
 
         do 
         {
             Console.Write("\nEnter your guess: ");
-            guess = Convert.ToInt32(Console.ReadLine());
-            userGuesses[numGuesses] = guess;
-            correct = checkGuess(guess);
-            numGuesses++;
+            string input = Console.ReadLine(); 
+            if(Int32.TryParse(input, out guess))  //check if input is an integer
+            {
+                userGuesses[numGuesses] = guess;
+                correct = checkGuess(guess);
+                numGuesses++;
+            }
+            else
+            {
+                Console.WriteLine("Please enter an integer value.");
+            }
+            
         } 
         while(correct == false && numGuesses < maxAllowed);
 
@@ -46,6 +57,30 @@
             Console.Write($"{userGuesses[i]} ");
         }
         Console.Write("]");
+    }
+    static int checkLevel(string difficulty)
+    {
+        difficulty.ToLower();
+        difficulty = char.ToUpper(difficulty[0]) + difficulty.Substring(1);
+
+        if(difficulty == "Hard")
+        {
+            return 5;
+        }
+        else if (difficulty == "Medium")
+        {
+            return 8;
+        }
+        else if (difficulty == "Easy")
+        {
+            return 10;
+        }
+        else
+        {
+            Console.WriteLine("Invalid difficulty entered.");
+            return -1;
+        }
+        
     }
     static bool checkGuess(int input)
     {
