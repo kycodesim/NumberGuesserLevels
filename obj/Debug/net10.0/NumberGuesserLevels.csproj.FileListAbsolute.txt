@@ -3,3 +3,13 @@ C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\obj\Debug\net10.0\NumberGu
 C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\obj\Debug\net10.0\NumberGuesserLevels.AssemblyInfo.cs
 C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\obj\Debug\net10.0\NumberGuesserLevels.csproj.CoreCompileInputs.cache
 C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\obj\Debug\net10.0\NumberGuesserLevels.sourcelink.json
+C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\bin\Debug\net10.0\NumberGuesserLevels.exe
+C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\bin\Debug\net10.0\NumberGuesserLevels.deps.json
+C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\bin\Debug\net10.0\NumberGuesserLevels.runtimeconfig.json
+C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\bin\Debug\net10.0\NumberGuesserLevels.dll
+C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\bin\Debug\net10.0\NumberGuesserLevels.pdb
+C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\obj\Debug\net10.0\NumberGuesserLevels.dll
+C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\obj\Debug\net10.0\refint\NumberGuesserLevels.dll
+C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\obj\Debug\net10.0\NumberGuesserLevels.pdb
+C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\obj\Debug\net10.0\NumberGuesserLevels.genruntimeconfig.cache
+C:\Users\pupsr\Documents\Projects\NumberGuesserLevels\obj\Debug\net10.0\ref\NumberGuesserLevels.dll

@@ -63,24 +63,30 @@
         difficulty.ToLower();
         difficulty = char.ToUpper(difficulty[0]) + difficulty.Substring(1);
 
-        if(difficulty == "Hard")
-        {
-            return 5;
+        try{
+            if(difficulty == "Hard")
+            {
+                return 5;
+            }
+            else if (difficulty == "Medium")
+            {
+                return 8;
+            }
+            else if (difficulty == "Easy")
+            {
+                return 10;
+            }
+            else
+            {
+                throw new Exception("Invalid difficulty entered."); 
+            }
         }
-        else if (difficulty == "Medium")
+        catch(Exception ex)
         {
-            return 8;
-        }
-        else if (difficulty == "Easy")
-        {
+            Console.WriteLine(ex.Message);
+            Console.WriteLine("Defaulting to easy.");
             return 10;
-        }
-        else
-        {
-            Console.WriteLine("Invalid difficulty entered.");
-            return -1;
-        }
-        
+        }  
     }
     static bool checkGuess(int input)
     {
